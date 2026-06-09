@@ -1,0 +1,31 @@
+1. Data Collection
+
+Data collection is the first step in the machine learning workflow. In this step, relevant data is gathered from different sources such as surveys, databases, websites, or sensors. The quality of the collected data directly affects model performance. For this assignment, the student performance dataset is used. It contains study hours, attendance, assignments, and marks.
+
+2. Data Cleaning
+
+Data cleaning is performed to remove errors, missing values, duplicates, and inconsistencies from the dataset. Clean data helps improve model accuracy and reliability. In real-world projects, this step is very important because raw data is often incomplete. For this dataset, no missing values are present.
+
+3. Feature Selection
+
+Feature selection is the process of choosing input variables that help predict the target variable. Good feature selection improves model performance and reduces complexity. In this dataset, Study_Hours, Attendance, and Assignments are selected as features. Marks is selected as the target variable.
+
+4. Train-Test Split
+
+The dataset is divided into training data and testing data. The training data is used to teach the model patterns from the dataset. The testing data is used to evaluate model performance on unseen data. In this assignment, 80% data is used for training and 20% for testing.
+
+5. Model Training
+
+Model training is the process of teaching a machine learning algorithm using training data. The algorithm learns relationships between features and labels. In this assignment, Linear Regression is used to learn how study hours, attendance, and assignments affect marks.
+
+6. Testing
+
+After training, the model is tested using test data. The model predicts output values for unseen records. These predictions are compared with actual values to measure performance. Testing helps determine whether the model generalizes well.
+
+7. Evaluation
+
+Evaluation measures how accurately the model performs. Metrics such as Mean Absolute Error (MAE) and R² Score are used. A lower MAE and higher R² value indicate better performance. Evaluation helps identify strengths and weaknesses of the model.
+
+8. Prediction
+
+Prediction is the final stage of the workflow. The trained model is used to predict outcomes for new data. In this assignment, the model predicts student marks based on study hours, attendance, and assignment completion. These predictions help demonstrate the practical use of machine learning.
